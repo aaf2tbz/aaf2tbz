@@ -28,7 +28,7 @@ ___
 
 [MetalSharp Wine](https://github.com/metalsharp/MetalSharp-Wine) - Arm64EC Wine 11.20 with FEX-Emu for Windows Gaming on MacOS without Rosetta. Also Includes a Wine 11.17 x86_64 Runtime Under Rosetta for Older Hardware or OS. 
 
-[VKD3D-Proton-MacOS](https://github.com/aaf2tbz/vkd3d-proton-macos) - D3D12 FL 12_2 Support For MacOS Silicon With VKD3D-Proton Using a Custom-Built Universal MoltenVK. 
+[MetalVulkan](https://github.com/metalsharp/MetalVulkan)) - Vulkan D3D12/11/10/9/8/7/6/5/3 -> MetalSharp MoltenVK -> Metal. The full DirectX Vulkan Pipeline for MacOS. 
 
 [Mullion](https://github.com/dttdrv/mullion) - A DXMT fork supporting D3D12, DLSS, and Frame Generation for Arm64 / x86_64 Wine's. I am an active contributor here and I strongly believe in this project's advancement overtime. 
 ___
