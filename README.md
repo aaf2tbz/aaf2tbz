@@ -26,7 +26,7 @@ ___
 
 [SignetAI](https://github.com/Signet-AI/signetai) - Co-Developer of Advanced Local Memory for Agents / LLM's, Own Your Memory, and Transfer it across devices. Works with a multitude of different harnesses and single / team dev applications. 
 
-[MetalSharp Wine](https://github.com/metalsharp/MetalSharp-Wine) - Arm64EC Wine 11.20 with FEX-Emu for Windows Gaming on MacOS without Rosetta. Also Includes a Wine 11.17 x86_64 Runtime Under Rosetta for Older Hardware or OS. 
+[MetalSharp Wine](https://github.com/metalsharp/MetalSharp-Wine) - Arm64EC Wine 11.22 with FEX-Emu for Windows Gaming on MacOS without Rosetta. Also Includes a Wine 11.22 x86_64 Runtime Under Rosetta for Older Hardware or OS. 
 
 [MetalVulkan](https://github.com/metalsharp/MetalVulkan) - Vulkan D3D12/11/10/9/8/7/6/5/3 -> MetalSharp MoltenVK -> Metal. The full DirectX Vulkan Pipeline for MacOS. 
 
