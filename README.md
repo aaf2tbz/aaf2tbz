@@ -1,4 +1,4 @@
-Founder of the MetalSharp Organization. Focused on Windows / Graphics Translations for Apple Silicon Architecture. 
+Founder of the MetalSharp Organization. Focused on Windows / Graphics Translations for Apple Silicon Architecture. Graduated Software Engineer. 
 
 <div>
   
