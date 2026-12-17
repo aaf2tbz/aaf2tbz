@@ -21,11 +21,11 @@ ___
 
 [MetalVulkan](https://github.com/metalsharp/MetalVulkan) - Vulkan D3D12/11/10/9/8/7/6/5/3 -> MetalSharp MoltenVK -> Metal. The full DirectX Vulkan Pipeline for MacOS. 
 
-[MetalCL](https://github.com/metalsharp/MetalCL) - A replacement to Apple's deprecated OpenCL, supporting up to OpenCL 3.1 on Metal, For Wine x86_64 / Wine Arm64/Arm64EC and Native MacOS Arm64. Khronos Conformant. 
+[MetalCL](https://github.com/metalsharp/MetalCL) - A Replacement to Apple's Deprecated OpenCL, Supporting up to OpenCL 3.1 on Metal, For Wine x86_64 / Wine Arm64/Arm64EC and Native MacOS Arm64. Khronos Conformant. 
 
-[WineMetalGL](https://github.com/metalsharp/WineMetalGL) - A replacement to Apple's OpenGL deprecated in 2018. OpenGL 1.0 -> 4.6 to Metal, and GLES 2.0 -> 3.2 to Metal For Wine x86_64 / Wine Arm64EC and Native MacOS Arm64. Khronos Conformant. 
+[WineMetalGL](https://github.com/metalsharp/WineMetalGL) - A Replacement to Apple's OpenGL, Deprecated in 2018. OpenGL 1.0 -> 4.6 to Metal, and GLES 2.0 -> 3.2 to Metal For Wine x86_64 / Wine Arm64EC and Native MacOS Arm64. Khronos Conformant. 
 
-[MetalVR](https://github.com/metalsharp/MetalVR) - Use MetalVR to play VR Games through Wine / Other Applications with [Mullion](https://github.com/dttdrv/mullion) as the renderer. 
+[MetalVR](https://github.com/metalsharp/MetalVR) - Use MetalVR to Play VR Games through Wine / Other Applications With [Mullion](https://github.com/dttdrv/mullion) as The Renderer. 
 
 
 ___
