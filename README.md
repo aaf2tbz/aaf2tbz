@@ -27,9 +27,6 @@ ___
 
 [MetalCL](https://github.com/metalsharp/MetalCL) - A replacement to Apple's deprecated OpenCL, supporting up to OpenCL 3.1 on Metal, both natively and for Arm64/x86_64 Wine's. 
 
-[Mullion](https://github.com/dttdrv/mullion) - A DXMT fork supporting D3D12, DLSS, and Frame Generation for Arm64 / x86_64 Wine's. I am an active contributor here and I strongly believe in this project's advancement overtime. 
-
-[SignetAI](https://github.com/Signet-AI/signetai) - Co-Developer of Advanced Local Memory for Agents / LLM's, Own Your Memory, and Transfer it across devices. Works with a multitude of different harnesses and single / team dev applications. 
 ___
 
 **Connect**
